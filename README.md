@@ -1,5 +1,9 @@
 # PAM-CDR
 
+
+### In order to facilitate timely maintenance and communication, our codebase has been transferred to the developer's GitHub. The website is https://github.com/IFYWB/PAM-CDR/tree/main. Welcome to visit!
+
+
 We additionally evaluated the performance of PAM-CDR on anticancer drug response datasets from the **Genomics of Drug Sensitivity in Cancer (GDSC)** dataset and the **Cancer Therapeutics Response Portal (CTRP)** dataset.
 
 After data filtering, identifier matching, and feature alignment, the processed GDSC dataset contains **221 drugs**, **928 cell lines**, and **163,531 valid drug–cell-line pairs**, including **101,633 resistant samples** and **61,898 sensitive samples**， and the CTRP dataset contains **470 drugs**, **795 cell lines**, and **45,669 valid drug–cell-line pairs**, including **21,857 resistant samples** and **23,812 sensitive samples**..
